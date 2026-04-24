@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Mercer",
+    "role": "Frontend Developer",
+    "image_url": "images/alex.png",
+    "bio": "Expert in React, Vue, and crafting beautiful, responsive user interfaces. Passionate about web accessibility and smooth animations.",
+    "social_links": {
+      "github": "#",
+      "linkedin": "#",
+      "twitter": "#"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Sarah Jenkins",
+    "role": "UX/UI Designer",
+    "image_url": "images/sarah.png",
+    "bio": "Creative thinker with an eye for detail. Specializes in creating intuitive and engaging user experiences using Figma and Adobe CC.",
+    "social_links": {
+      "dribbble": "#",
+      "linkedin": "#"
+    }
+  },
+  {
+    "id": 3,
+    "name": "David Chen",
+    "role": "Backend Developer",
+    "image_url": "images/david.png",
+    "bio": "Node.js and Python enthusiast. Builds scalable APIs, manages databases, and ensures robust server-side architecture.",
+    "social_links": {
+      "github": "#",
+      "linkedin": "#"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Emily Rodriguez",
+    "role": "Project Manager",
+    "image_url": "images/emily.png",
+    "bio": "Agile certified professional. Keeps the team organized, tracks progress, and ensures timely delivery of high-quality products.",
+    "social_links": {
+      "linkedin": "#",
+      "twitter": "#"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Marcus Johnson",
+    "role": "Frontend Developer",
+    "image_url": "images/marcus.png",
+    "bio": "Specializes in Angular and modern web development practices. Loves building reusable component libraries.",
+    "social_links": {
+      "github": "#",
+      "linkedin": "#"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Priya Patel",
+    "role": "Full Stack Developer",
+    "image_url": "images/priya.png",
+    "bio": "Bridges the gap between frontend and backend. Proficient in the MERN stack and cloud deployments.",
+    "social_links": {
+      "github": "#",
+      "linkedin": "#"
+    }
+  }
+]
